@@ -59,4 +59,4 @@ Authorization: Bearer <token>
 - Fetch API para requests JSON
 
 ---
-![Modern](https://img.shields.io/badge/Design-Modern-ff69b4) ![No%20Hardcode](https://img.shields.io/badge/Data-No%20Hardcode-success)
+
